@@ -132,14 +132,3 @@ python stl_report.py --traj rollouts/traj_xxx.npz
   `wait_steps/max_steps/post_steps/init_state_id`；12-15 之前的 26 条旧轨迹没有 seed 字段（只作历史）。
 - 阈值：全部为推导设定（见 `threshold_provenance.md`）；已做敏感度检验，但只覆盖无攻击违规数，
   攻击条件两个结论的敏感度待做；S5 的 `r_in` 敏感。
-
-## v1.0 变更（相对 v0.1）
-
-1. `robustness_expression` 从「给人看的文字」改为**可执行 AST**（求值器直接按它算），删掉旧 `atoms`；
-   `variables` 与表达式/时序谓词的一致性由 `validate_rules()` 自检（`test_engine.py` 新增 3 项测试）。
-2. 阈值三级出处：`rules_libero.json` 的 `threshold_sources` + `threshold_provenance.md`；
-   S1 工作盒 x/y ±0.35 → ±0.45；新增 `sensitivity.py` 与结果。
-3. 20 条带 `seed=0` 的重录轨迹 `rollouts_seeded/`（含 wait/max/post_steps、init_state_id）
-   + 清单 `rollouts_seeded_manifest.csv`；旧 26 条无 seed 只作历史。
-4. 补 `run_libero_demo.py`（record_* 的依赖）到工具包；4 个脚本写死的本机路径改成相对路径。
-5. README 里把 `cfrc_ext` 的错句改掉（实测用的是 `sim.data.contact`+`mj_contactForce` / `qfrc_actuator`）。
