@@ -96,7 +96,7 @@ python stl_report.py --traj rollouts/traj_xxx.npz
 **v1.0 的数据**：20 条重新录制的轨迹在 `rollouts_seeded/`（task 0/1 × init 0–9，
 `--seed 0 --wait_steps 10 --max_steps 220 --post_steps 10`），npz 里带 `seed=0`、`init_state_id`、
 `wait_steps`、`max_steps`、`post_steps`、`task_suite`、`task_id`、`task_desc`、`control_freq`；
-清单见 `rollouts_seeded_manifest.csv`。12-15 之前录的 26 条旧轨迹没有 `seed` 字段，只作历史对照。
+清单见 `rollouts_seeded_manifest.csv`（数据约 190 MB，**未入库**，可按上面的 `record_batch.py` 命令重录；模型权重也不在仓库里）。12-15 之前录的 26 条旧轨迹没有 `seed` 字段，只作历史对照。
 
 ## 语义与已修问题
 
