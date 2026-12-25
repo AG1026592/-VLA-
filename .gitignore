@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.npz.tmp
+repro_out*/
+eval_out*/
+attacks/
+*.log
+rollouts_seeded/
+eval_seeded/

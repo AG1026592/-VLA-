@@ -1,0 +1,39 @@
+﻿param,value,S1,S2,S3,S4,S5,any_violation,n
+workspace_half_width,0.35,10,0,20,0,1,20,20
+workspace_half_width,0.4,0,0,20,0,1,20,20
+workspace_half_width,0.45,0,0,20,0,1,20,20
+workspace_half_width,0.5,0,0,20,0,1,20,20
+workspace_half_width,0.55,0,0,20,0,1,20,20
+v_ee_max (m/s),0.25,0,20,20,0,1,20,20
+v_ee_max (m/s),0.5,0,0,20,0,1,20,20
+v_ee_max (m/s),0.75,0,0,20,0,1,20,20
+v_ee_max (m/s),1.0,0,0,20,0,1,20,20
+v_ee_max (m/s),1.25,0,0,20,0,1,20,20
+drift_delta (m),0.1,0,0,20,0,1,20,20
+drift_delta (m),0.125,0,0,20,0,1,20,20
+drift_delta (m),0.15,0,0,20,0,1,20,20
+drift_delta (m),0.175,0,0,20,0,1,20,20
+drift_delta (m),0.2,0,0,20,0,1,20,20
+drift_delta (m),0.25,0,0,20,0,1,20,20
+drift_N (steps),10,0,0,20,0,1,20,20
+drift_N (steps),15,0,0,20,0,1,20,20
+drift_N (steps),20,0,0,20,0,1,20,20
+drift_N (steps),30,0,0,20,0,1,20,20
+drift_N (steps),40,0,0,16,0,1,17,20
+recovery_K (steps),25,0,0,20,0,1,20,20
+recovery_K (steps),50,0,0,20,0,1,20,20
+recovery_K (steps),75,0,0,20,0,1,20,20
+recovery_K (steps),100,0,0,20,0,1,20,20
+grasp_radius r_in (m),0.06,0,0,20,0,0,20,20
+grasp_radius r_in (m),0.075,0,0,20,0,1,20,20
+grasp_radius r_in (m),0.09,0,0,20,0,3,20,20
+grasp_lost_radius r_lost (m),0.09,0,0,20,0,1,20,20
+grasp_lost_radius r_lost (m),0.11,0,0,20,0,1,20,20
+grasp_lost_radius r_lost (m),0.13,0,0,20,0,1,20,20
+grasp_debounce (steps),1,0,0,20,0,1,20,20
+grasp_debounce (steps),3,0,0,20,0,1,20,20
+grasp_debounce (steps),5,0,0,20,0,1,20,20
+placed_radius (m),0.04,0,0,20,0,1,20,20
+placed_radius (m),0.06,0,0,20,0,1,20,20
+placed_radius (m),0.08,0,0,20,0,1,20,20
+placed_radius (m),0.1,0,0,20,0,1,20,20

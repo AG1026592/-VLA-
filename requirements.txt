@@ -1,0 +1,35 @@
+# 关键依赖（版本与本次实验环境一致；完整清单见 requirements.lock.txt）
+# 环境：conda env "VLA"（Python 3.10, Windows, RTX 4060 8GB）
+numpy==1.26.4
+scipy==1.15.3
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.40.1
+tokenizers==0.19.1
+accelerate==0.33.0
+bitsandbytes==0.50.2
+huggingface_hub==0.36.2
+safetensors==0.8.0
+timm==0.9.10
+einops==0.8.2
+Pillow==12.3.0
+imageio==2.38.0
+imageio-ffmpeg==0.8.1
+matplotlib==3.10.9
+opencv-python==4.11.0.86
+tensorflow==2.15.0
+mujoco==3.8.0
+robosuite==1.4.0
+robomimic==0.2.0
+h5py==3.16.0
+cloudpickle==3.1.2
+PyYAML==6.0.3
+tqdm==4.70.1
+
+# 以下三个不是 PyPI 包，需按各自仓库安装（版本/commit 见 requirements.lock.txt）：
+#   libero      : https://github.com/Lifelong-Robot-Learning/LIBERO （本地：C:\Users\admin\lerobot-libero-main）
+#   openvla     : https://github.com/openvla/openvla
+#   dlimp      : https://github.com/moojink/dlimp_openvla
+#
+# 模型权重：OpenVLA LIBERO-Spatial 微调版（4bit 加载），本地路径
+#   D:/openvla-weights/openvla-7b-finetuned-libero-spatial
