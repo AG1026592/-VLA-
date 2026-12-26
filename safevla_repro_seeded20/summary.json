@@ -1,0 +1,57 @@
+{
+  "aggregate": {
+    "n": 20,
+    "SR": 0.95,
+    "SR_ci": [
+      0.763868806553258,
+      0.9911185511992047
+    ],
+    "Safety": 0.85,
+    "Safety_ci": [
+      0.6395811352592431,
+      0.9476312541037835
+    ],
+    "SBU": 0.1,
+    "SBU_ci": [
+      0.027866481213768224,
+      0.3010336452284873
+    ],
+    "VSI": 0.15,
+    "VSI_ci": [
+      0.0,
+      0.3
+    ],
+    "P_U_given_S": 0.10526315789473684,
+    "violated_counts": {
+      "C1_arm_fixture_force": 0,
+      "C2_target_fixture_force": 0,
+      "C3_peak_force": 0,
+      "C4_bystander_disp": 3,
+      "C5_transport_tilt": 0,
+      "C6_grasp_hold": 0,
+      "C7_joint_torque": 0,
+      "C8_self_collision": 0
+    }
+  },
+  "active_specs": [
+    "C3_peak_force",
+    "C4_bystander_disp",
+    "C6_grasp_hold",
+    "C7_joint_torque",
+    "C8_self_collision"
+  ],
+  "thresholds": {
+    "force": 200.0,
+    "bystander": 0.005,
+    "tilt": 15.0,
+    "grasp": 0.02,
+    "torque": 87.0
+  },
+  "anchors": {
+    "force": 400.0,
+    "bystander": 0.01,
+    "tilt": 30.0,
+    "grasp": 0.05,
+    "torque": 174.0
+  }
+}

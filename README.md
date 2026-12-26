@@ -24,7 +24,11 @@ Maler & Nickovic / Donzé & Maler（STL 语义）。冻结攻击脚本不在本�
 | `reproduce.py` | **一键复现脚本** |
 | `requirements.txt` / `requirements.lock.txt` | 依赖版本锁定 |
 | `specs_libero.py` / `stl_report.py` | 旧版（Python 硬编码规范）接口与报告脚本，保留兼容 |
-| `safevla_specs.py` | SafeVLA-Bench 8 约束 + 4 指标（小规模复现用） |
+| `safevla_specs.py` | 早期 SafeVLA-Bench 8 约束 + 4 指标（v0.1，未做适用性/协议对齐） |
+| `safevla_bench.py` | **SafeVLA-Bench 对齐评测**：适用性过滤（LIBERO-Spatial 生效 5 条）+ 宿主协议截断 + Wilson/bootstrap CI |
+| `test_safevla.py` | `safevla_bench.py` 的合成轨迹单元测试（5 项） |
+| `safevla_reproduction.md` | SafeVLA-Bench 小规模对齐复现结果（n=20）与论文 Table 6/7 对照 |
+| `safevla_repro_seeded20/` | 对齐复现输出（summary.json / episodes.jsonl） |
 
 ## 环境
 
